@@ -10,11 +10,11 @@ export const EVENTS: EventConfig[] = [
     title: '朝ラン',
     location: '恵比寿ガーデンプレイス集合・発着',
     description:
-      '水曜の朝を気持ちよく動かす、朝ランです。ゆるいペースで、走った後は清々しい一日のスタートに。初参加・お一人参加も大歓迎です。',
+      '朝を気持ちよく動かす、朝ランです。ゆるいペースで、走った後は清々しい一日のスタートに。初参加・お一人参加も大歓迎です。',
     recurrence: {
       mode: 'dates',
-      dates: ['2026-10-14T07:30:00', '2026-10-28T08:30:00'],
-      time: '07:30'
+      dates: ['2026-12-01T08:30:00'],
+      time: '08:30'
     },
     timeLabelOverride: '8:30〜',
     deadlineDaysBefore: 0,
